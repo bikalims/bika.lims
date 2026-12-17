@@ -133,6 +133,8 @@ This will also remove the DB
 
 ### Component Versions
 
+Client Divisions is included in the upcoming Ingwe 4.3.0 release.
+
 | Component                    | Version | License | Upstream Source |
 |------------------------------|---------|---------|-----------------|
 | senaite.core                 | 2.7.15 | GPL-2.0 | [GitHub](https://github.com/senaite/senaite.core) |
@@ -144,12 +146,12 @@ This will also remove the DB
 | bika.coa                     | 2.7.0 | GPL-2.0 | [GitHub](https://github.com/bikalabs/bika.coa) |
 | senaite.instruments          | 2.0.0 | GPL-2.0 | [GitHub](https://github.com/senaite/senaite.instruments) |
 | senaite.sampleimporter       | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/senaite/senaite.sampleimporter) |
-| senaite.timeseries           | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/senaite/senaite.timeseries) |
+| senaite.timeseries           | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.timeseries) |
 | senaite.samplepointlocations | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/senaite/senaite.samplepointlocations) |
 | bika.extras                  | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalabs/bika.extras) |
 | senaite.crms                 | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.crms) |
 | bika.reports                 | 2.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/bika.reports) |
-| senaite.timeseries           | 2.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.timeseries) |
+| senaite.clientdivisions      | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.clientdivisions) |
 | senaite.receivedemail        | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.receivedemail) |
 | senaite.batchinvoices        | 1.0.0 | GPL-2.0 | [GitHub](https://github.com/bikalims/senaite.batch.invoices) |
 
